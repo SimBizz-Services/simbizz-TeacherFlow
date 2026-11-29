@@ -1,11 +1,11 @@
-# Using SimBizz SimBizz TeacherFlow with Claude
+# Using SimBizz TeacherFlow with Claude
 
-1. Open the SimBizz SimBizz TeacherFlow app and prepare a lesson brief.
+1. Open the SimBizz TeacherFlow app and prepare a lesson brief.
 2. Download or open `SKILL.md` from this folder.
 3. If your Claude account exposes the Skills upload feature, follow Anthropic's current official instructions to create or upload a skill. Package the skill directory as a ZIP if the interface requests a ZIP.
 4. In Claude, attach the original lesson PDF, document, images, slides or media that you want it to analyse.
-5. Paste the lesson brief and ask Claude to follow the SimBizz SimBizz TeacherFlow teaching skill.
-6. Copy the completed lesson back into SimBizz SimBizz TeacherFlow's Guided Teaching workspace.
+5. Paste the lesson brief and ask Claude to follow the SimBizz TeacherFlow teaching skill.
+6. Copy the completed lesson back into SimBizz TeacherFlow's Guided Teaching workspace.
 
 Skill availability and upload requirements can vary by plan, region and feature settings. When Skills are unavailable, paste [QUICK-START-PROMPT.md](QUICK-START-PROMPT.md) into a normal Claude chat.
 
