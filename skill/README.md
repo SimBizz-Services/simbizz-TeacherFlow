@@ -1,4 +1,4 @@
-# TeacherFlow AI skill
+# SimBizz TeacherFlow AI skill
 
 - `SKILL.md`: complete portable teaching workflow.
 - `QUICK-START-PROMPT.md`: paste into a normal AI chat.
