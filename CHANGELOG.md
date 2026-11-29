@@ -9,5 +9,12 @@
 - Guided teaching view with step navigation.
 - Browser-local lesson library.
 - Markdown, Word-compatible and print-to-PDF exports.
-- Portable TeacherFlow teaching skill.
-- MIT licence.
+- Portable SimBizz TeacherFlow teaching skill.
+- SimBizz Restricted Use License (SRUL) 1.0.
+
+## 0.2.0 — SimBizz rebrand and licence update
+
+- Rebranded the application, teaching skill and project documentation as SimBizz TeacherFlow.
+- Added an in-app About section identifying SimBizz as owner.
+- Replaced the MIT licence with SimBizz Restricted Use License (SRUL) 1.0.
+- Updated GitHub Pages publishing instructions for the SimBizz-Services repository.
