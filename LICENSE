@@ -1,21 +1,88 @@
-MIT License
+SimBizz Restricted Use License (SRUL) 1.0
 
-Copyright (c) 2026 TeacherFlow contributors
+Copyright (c) 2026 SimBizz. All rights reserved.
+Effective date: November 29, 2026.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+IMPORTANT: This is a custom, restrictive use license. It is not an
+open-source license and does not grant permission to modify the Software.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Ownership
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+The SimBizz TeacherFlow application, its original source code, documentation,
+visual design, product name, logos and SimBizz branding are claimed by and
+reserved to SimBizz, represented on GitHub by the SimBizz-Services
+organisation, except for materials identified as belonging to third parties.
+Nothing in this License transfers ownership or copyright to a user, licensee,
+contributor or other person. SimBizz retains all rights not expressly granted
+below.
+
+This License applies to the Software and its associated project materials.
+It does not claim ownership of lesson content, notes, files or other materials
+created or supplied by users while using the Software. Those materials remain
+subject to the rights of their respective owners.
+
+2. Permission to use
+
+Subject to compliance with this License, SimBizz grants every recipient a
+worldwide, non-exclusive, royalty-free, non-transferable permission to
+download, install, run, display and use an unmodified copy of SimBizz
+TeacherFlow for personal, educational, organisational, internal business and
+commercial purposes.
+
+You may make copies reasonably necessary to install, run and back up the
+unmodified Software. You may share or redistribute an unmodified copy only
+if you include this License and all existing copyright, attribution and
+branding notices.
+
+3. No modifications
+
+You may not, without prior written permission from SimBizz:
+
+- Modify, adapt, translate, alter, patch or otherwise change the Software.
+- Create, publish, distribute or use a modified version or derivative work.
+- Remove, hide, replace or alter any SimBizz name, logo, copyright notice,
+  attribution, trademark or other ownership notice.
+- Rebrand the Software, present it as your own product, or claim ownership
+  or authorship of the Software.
+- Sublicense the Software or grant rights beyond the permissions in this
+  License.
+
+4. Ownership and branding
+
+All rights not expressly granted remain with SimBizz. Use of the Software does
+not give you ownership of the source code, application, product name, branding
+or any intellectual property belonging to SimBizz. The SimBizz name and logos
+may be used only as they appear in an unmodified copy of the Software or to
+refer accurately to the official project.
+
+5. Termination
+
+The permission to use the Software ends automatically if you breach this
+License. When it ends, you must stop using and sharing copies of the Software
+that are governed by this License.
+
+6. No warranty
+
+The Software is provided "AS IS", without warranty of any kind, express or
+implied, including but not limited to warranties of merchantability, fitness
+for a particular purpose and non-infringement. To the maximum extent
+permitted by applicable law, SimBizz will not be liable for any claim,
+damages or other liability arising from the Software or its use.
+
+7. Previously distributed versions
+
+Certain earlier copies or versions of the Software may have been distributed
+under different terms. Nothing in this License is intended to revoke or
+retroactively limit permissions validly granted for those copies or versions.
+This SimBizz Restricted Use License applies to copies and versions expressly
+distributed by SimBizz under SRUL 1.0, to the extent SimBizz owns or controls
+the applicable rights. Anyone relying on permissions granted for an earlier
+copy or version should refer to the terms that accompanied that copy or
+version.
+
+8. Contact
+
+For written permission to modify, adapt, rebrand, redistribute outside the
+permissions above, or otherwise use the Software beyond this License, contact
+SimBizz through the official project:
+https://github.com/SimBizz-Services/simbizz-TeacherFlow
